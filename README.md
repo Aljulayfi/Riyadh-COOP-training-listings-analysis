@@ -2,7 +2,7 @@
 
 An interactive Power BI dashboard analyzing 30 cooperative training (COOP) listings in Riyadh, built to answer one question: **what does the market ask for, and where does an MIS student fit?**
 
-![Dashboard](Dashboard_snapshot.png)
+![Dashboard](Dashboard%20snapshot.png)
 
 ## Key findings
 
